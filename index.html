@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/style.css" rel="stylesheet">
+
+    <title>User Register Form</title>
+  </head>
+  <body>
+   <h1 class="text-center mt-10 text-xl font-semibold">User Registration form</h1>
+
+   <form method="post" class="bg-slate-200 w-full max-w-lg mx-auto mt-3">
+
+    <div class="flex flex-col mb-4">
+      <label for="fullName" class="px-2 m-2">Full Name <span class="text-red-700">*</span></label>
+      <input type="text" 
+      placeholder="Enter Your Full Name" class="bg-slate-50 px-3 py-1 m-4 rounded mt-1.5 " 
+      id="fullName">
+    </div>
+    <div class="flex flex-col mb-4">
+      <label for="fullName" class="px-2 m-2">Email <span class="text-red-700">*</span></label>
+      <input type="text" 
+      placeholder="Enter Your Email" class="bg-slate-50 px-3 py-1 m-4 rounded mt-1.5 " 
+      id="fullName">
+    </div>
+    <div class="flex flex-col mb-4">
+      <label for="fullName" class="px-2 m-2">Phone Number<span class="text-red-700">*</span></label>
+      <input type="text" 
+      placeholder="Enter Your Phone Number" class="bg-slate-50 px-3 py-1 m-4 rounded mt-1.5 " 
+      id="fullName">
+    </div>
+    <div class="flex flex-col mb-4">
+      <label for="fullName" class="px-2 m-2">Address <span class="text-red-700">*</span></label>
+      <input type="text" 
+      placeholder="Enter Your Address" class="bg-slate-50 px-3 py-1 m-4 rounded mt-1.5 " 
+      id="fullName">
+    </div>
+    <button class="border-2 m-2 px-4 rounded py-2 hover:text-white hover:bg-red-500 borded cursor-pointer border-hidden">Cencel</button>
+    <button class="border-2 m-2 px-4 rounded hover:bg-green-800 py-2 bg-green-600 text-white transition-all cursor-pointer">save</button>
+   </form>
+  
+
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
